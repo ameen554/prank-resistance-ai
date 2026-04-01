@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prank Resistance AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="background-glow glow-1"></div>
+    <div class="background-glow glow-2"></div>
+
+    <main class="app-container">
+
+        <!-- Landing Screen -->
+        <section id="landing-screen" class="screen active">
+            <div class="card">
+                <p class="tag">Advanced Human Nonsense Scanner</p>
+                <h1>Prank Resistance AI</h1>
+                <p class="subtitle">
+                    A highly unnecessary behavioral analysis system designed to detect whether a human can be fooled.
+                </p>
+
+                <div class="stats">
+                    <div class="stat-box">
+                        <span class="stat-value">99.3%</span>
+                        <span class="stat-label">Confidence</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value">v2.6</span>
+                        <span class="stat-label">Model</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value">Safe</span>
+                        <span class="stat-label">Status</span>
+                    </div>
+                </div>
+
+                <button id="start-btn" class="primary-btn">Start Scan</button>
+            </div>
+        </section>
+
+        <!-- Name Screen -->
+        <section id="name-screen" class="screen">
+            <div class="card">
+                <p class="tag">Calibration Required</p>
+                <h2>Before we start this bakchodi...</h2>
+                <p class="subtitle">
+                    Enter your name so the system can judge you personally.
+                </p>
+
+                <input type="text" id="name-input" class="name-input" placeholder="Enter your good name..."
+                    maxlength="20" />
+
+                <button id="begin-scan-btn" class="primary-btn">Begin Scan</button>
+                <p id="name-warning" class="warning-text"></p>
+            </div>
+        </section>
+
+        <!-- Question Screen -->
+        <section id="question-screen" class="screen">
+            <div class="card">
+                <p class="tag">Behavior Test</p>
+                <h2 id="question-title">Question will appear here</h2>
+                <p class="subtitle" id="question-subtitle">
+                    Loading questionable life choices...
+                </p>
+
+                <div id="answer-buttons" class="answer-buttons"></div>
+                <p id="reaction-text" class="reaction-text"></p>
+            </div>
+        </section>
+
+        <!-- Analysis Screen -->
+        <section id="analysis-screen" class="screen">
+            <div class="card">
+                <p class="tag">Overthinking Analysis Engine</p>
+                <h2>Analyzing behavioral profile...</h2>
+                <p class="subtitle">
+                    Please wait while the system acts overqualified for this task.
+                </p>
+
+                <div class="progress-wrapper">
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <p id="progress-percent" class="progress-percent">0%</p>
+                </div>
+
+                <p id="analysis-text" class="analysis-text">Initializing scan...</p>
+            </div>
+        </section>
+
+        <!-- Result Screen -->
+        <section id="result-screen" class="screen">
+            <div class="card">
+                <p class="tag">Final Judgment</p>
+                <h2 id="result-heading">Analysis Complete</h2>
+                <p id="result-subtitle" class="subtitle">
+                    Subject evaluation complete.
+                </p>
+
+                <div class="result-grid">
+                    <div class="result-box">
+                        <span id="prank-score" class="result-value">97%</span>
+                        <span class="result-label">Prank Resistance</span>
+                    </div>
+                    <div class="result-box">
+                        <span id="suspicion-score" class="result-value">High</span>
+                        <span class="result-label">Trust Issues</span>
+                    </div>
+                    <div class="result-box">
+                        <span id="foolability-score" class="result-value">3%</span>
+                        <span class="result-label">Foolability</span>
+                    </div>
+                    <div class="result-box">
+                        <span id="roast-score" class="result-value">Strong</span>
+                        <span class="result-label">Bakchodi Defense</span>
+                    </div>
+                </div>
+
+                <div class="final-message-box">
+                    <p class="final-line">
+                        <strong>Conclusion:</strong> Normal tricks were clearly not going to work on you.
+                    </p>
+                    <p class="reveal-line">So I had to use software.</p>
+                    <p class="april-line">Happy April Fool’s 😌</p>
+
+                    <button id="notes-btn" class="secondary-btn">View Internal Notes</button>
+
+                    <div id="notes-box" class="notes-box hidden">
+                        <p class="notes-title">Internal System Notes</p>
+                        <ul id="notes-list" class="notes-list"></ul>
+                    </div>
+                </div>
+
+                <button id="restart-btn" class="primary-btn">Run Scan Again</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
